@@ -1,0 +1,12 @@
+PySide6
+EbookLib==0.20
+PyMuPDF
+Pillow
+rapidocr-onnxruntime
+scipy
+Flask
+chromadb==0.5.5
+
+pypinyin
+psycopg[binary]
+mcp==1.27.0

@@ -1,0 +1,11 @@
+name: slicead-qt-cpu
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - scipy
+  - pip:
+      - -r requirements.txt
+      - "chromadb==0.5.5"

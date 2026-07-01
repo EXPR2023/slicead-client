@@ -1,0 +1,17 @@
+name: slicead-qt-gpu
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - scipy
+  - pip:
+      - -r requirements.txt
+      - "chromadb==0.5.5"
+      # GPU 路线（CUDA 12.x + cuDNN 9.x）
+      # onnxruntime-gpu 1.17+ 通常要求 CUDA 12 / cuDNN 9。
+      # 请确保打包/运行时的 libs_cuda/ 放置的是对应 DLL。
+      # 注意：onnxruntime 与 onnxruntime-gpu 通常互斥。
+      # 若 -r requirements.txt 拉入了 CPU 版 onnxruntime，安装 onnxruntime-gpu 时通常会自动卸载它。
+      - "onnxruntime-gpu>=1.17"

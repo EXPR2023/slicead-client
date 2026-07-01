@@ -1,0 +1,107 @@
+# --- IDE and Editors ---
+.idea/
+
+# VS Code：保留可复现的调试配置，其它本地文件忽略
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# --- Distribution / Build ---
+build/
+dist/
+*.egg-info/
+.eggs/
+# Inno Setup Output
+Output/
+
+# Portal static download artifacts served outside git.
+slicead/assets/admin_portal/static/downloads/
+slicead_qt/assets/admin_portal/static/downloads/
+
+# --- PyInstaller ---
+# Ignore generated specs, but keep our custom one
+*.spec
+!Slicead.spec
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+tests/__pycache__/
+.codex_pytest_temp
+cache/
+
+# --- Application Data / Logs ---
+logs/
+*.log
+debug.log
+recovery.log
+error_log.txt
+# Old data folder if it exists
+.pro_pdf_reader/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Large Files/Binaries ---
+# CUDA DLL 通常较大且可能有分发/许可约束：默认不纳入 git
+libs_cuda/*
+!libs_cuda/README_VERSION_MISMATCH.md
+# --- Docs: ignore all .md except user-guide ---
+docs/*.md
+docs/**/*.md
+!docs/user-guide/
+!docs/user-guide/**/*
+docs/knowledge_repository
+docs/skills/
+
+# MCP config — per-user local environment
+.mcp.json
+
+# Runtime debug artifacts
+slicead/last_request_payload.json
+temp_pyright_output.json
+
+# --- Temporary & Misc ---
+.pytest_review_targeted.*
+*.tmp
+*.bak
+*.tar.gz
+codex_retry_manual_*
+dist_verify_chroma/
+
+# Local release/deploy secrets. Do not commit tokens.
+tools/scripts/local_cd_pipeline.local.ps1
+
+.pytest_tmp_codex_local_skill_calls/
+
+# Jekyll/GitHub Pages local build outputs for docs.
+docs/_site/
+docs/.jekyll-cache/
+docs/.jekyll-metadata
+docs/.sass-cache/
+
+# Local pytest/codex scratch data
+.codex_pytest_file_runs/
+.codex_pytest_temp/
+.codex_pytest_tmp_*/
+.pytest_tmp_*/
+.codex_sqlite_probe*.db*
+
+src参考标杆/

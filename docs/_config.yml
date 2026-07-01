@@ -1,0 +1,49 @@
+title: Slicead Docs
+description: Slicead user and developer documentation.
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+
+url: https://expr2023.github.io
+baseurl: /slicead-client
+
+plugins:
+  - jekyll-remote-theme
+
+search_enabled: true
+heading_anchors: true
+color_scheme: light
+
+aux_links:
+  Slicead:
+    - https://slicead.net
+  GitHub:
+    - https://github.com/EXPR2023/slicead-client
+
+gh_edit_link: true
+gh_edit_link_text: "在 GitHub 编辑此页"
+gh_edit_repository: "https://github.com/EXPR2023/slicead-client"
+gh_edit_branch: "main"
+gh_edit_source: docs
+gh_edit_view_mode: "edit"
+
+footer_content: "Copyright &copy; Slicead contributors."
+
+exclude:
+  - scripts/
+  - skills/
+  - wiki/
+  - ANKI_PLUGIN_FEASIBILITY.md
+  - conversation_modes_draft.md
+  - conversation_modes_tasklist.md
+  - ENV_SETUP.md
+  - knowledge_maintenance_plan.md
+  - knowledge_repository
+  - LEGAL_COMPLIANCE.md
+  - MCP_MINIMAL_INTERFACE_CHECKLIST.md
+  - projectDOC.md
+  - RAG_PLAN.md
+  - RELEASE_VARIANTS_BUILD.md
+  - RELEASE_VARIANTS_RELEASE.md
+  - RELEASE_VARIANTS_ROLLBACK.md
+  - RELEASE_VARIANTS_RUNTIME.md
+  - SERVER_SYNC_RUNBOOK.md
+  - TODO.md
